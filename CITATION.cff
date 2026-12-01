@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use FishNet, please cite the article below."
+title: "FishNet"
+type: software
+authors:
+  - family-names: Mercé
+    given-names: Théo
+    orcid: "https://orcid.org/0009-0004-9797-0114"
+repository-code: "https://github.com/TheoMrc/FishNet"
+license-url: "https://github.com/TheoMrc/FishNet/blob/main/LICENSE"
+preferred-citation:
+  type: article
+  title: "Automated assessment of neuromuscular function, postural control, and seizure-like behavior for toxicology and drug discovery"
+  journal: "Communications Biology"
+  year: 2026
+  authors:
+    - family-names: Mercé
+      given-names: Théo
+    - family-names: Al Kassir
+      given-names: Sara
+    - family-names: Réaud
+      given-names: Emilien
+    - family-names: Windels
+      given-names: Etienne
+    - family-names: Bourcier
+      given-names: Laure M.
+    - family-names: Soares
+      given-names: Magalie
+    - family-names: Knoll-Gellida
+      given-names: Anja
+    - family-names: Babin
+      given-names: Patrick J.
