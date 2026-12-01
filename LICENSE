@@ -1,0 +1,56 @@
+FishNet license
+Free for academic and non-commercial use, with a citation requirement.
+Commercial use requires a prior written agreement.
+
+Copyright (c) 2026 Théo Mercé. All rights not expressly granted below are reserved.
+
+1. Academic and non-commercial use
+
+   Permission is granted, free of charge, to use, copy, modify and redistribute
+   this software, its modified versions, the trained model weights distributed
+   with it, and models trained with it (the "Software") for academic research,
+   teaching and other non-commercial purposes, by universities, public research
+   institutions, non-profit organisations and individuals, provided that:
+
+   a. this copyright notice and this license are kept in all copies and
+      modified versions of the Software;
+
+   b. any publication, preprint, thesis, report, poster, presentation or
+      software documentation that presents results obtained with the Software
+      cites the following article:
+
+        Mercé T., Al Kassir S., Réaud E., Windels E., Bourcier L. M., Soares M.,
+        Knoll-Gellida A. & Babin P. J. Automated assessment of neuromuscular
+        function, postural control, and seizure-like behavior for toxicology
+        and drug discovery. Communications Biology (2026).
+        [Full reference and DOI: see CITATION.cff and README.md.]
+
+   c. software derived from the Software states in its documentation that it
+      is based on FishNet, gives the citation above, and is distributed under
+      this same license.
+
+2. Commercial use
+
+   Any commercial use of the Software requires a prior written agreement with
+   the copyright holder. Commercial use includes, among others: use by or on
+   behalf of a for-profit organisation, including internal research and
+   development; use to provide paid services, such as contract research or
+   analysis services; inclusion of the Software, or of models trained with it,
+   in a product or service that is sold or licensed; and redistribution of the
+   Software for a fee.
+
+   Contact for commercial licensing: https://bio-devs.com
+
+3. Example data
+
+   The example images and videos in examples/ are provided only to test the Software.
+
+4. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+   IN THE SOFTWARE.
