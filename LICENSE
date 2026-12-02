@@ -2,7 +2,7 @@ FishNet license
 Free for academic and non-commercial use, with a citation requirement.
 Commercial use requires a prior written agreement.
 
-Copyright (c) 2026 Théo Mercé. All rights not expressly granted below are reserved.
+Copyright (c) 2026 Université de Bordeaux. All rights not expressly granted below are reserved.
 
 1. Academic and non-commercial use
 
@@ -21,8 +21,8 @@ Copyright (c) 2026 Théo Mercé. All rights not expressly granted below are rese
 
         Mercé T., Al Kassir S., Réaud E., Windels E., Bourcier L. M., Soares M.,
         Knoll-Gellida A. & Babin P. J. Automated assessment of neuromuscular
-        function, postural control, and seizure-like behavior for toxicology
-        and drug discovery. Communications Biology (2026).
+        function as well as postural control and seizure-like behavior for
+        toxicology and drug discovery. Communications Biology (2026).
         [Full reference and DOI: see CITATION.cff and README.md.]
 
    c. software derived from the Software states in its documentation that it
@@ -39,7 +39,7 @@ Copyright (c) 2026 Théo Mercé. All rights not expressly granted below are rese
    in a product or service that is sold or licensed; and redistribution of the
    Software for a fee.
 
-   Contact for commercial licensing: https://bio-devs.com
+   Contact for commercial licensing: Université de Bordeaux, https://www.u-bordeaux.fr
 
 3. Example data
 
