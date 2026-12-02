@@ -10,7 +10,7 @@ repository-code: "https://github.com/TheoMrc/FishNet"
 license-url: "https://github.com/TheoMrc/FishNet/blob/main/LICENSE"
 preferred-citation:
   type: article
-  title: "Automated assessment of neuromuscular function, postural control, and seizure-like behavior for toxicology and drug discovery"
+  title: "Automated assessment of neuromuscular function as well as postural control and seizure-like behavior for toxicology and drug discovery"
   journal: "Communications Biology"
   year: 2026
   authors:
